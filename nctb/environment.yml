@@ -1,0 +1,37 @@
+name: py312_nctb
+channels:
+  - conda-forge
+dependencies:
+  - dask
+  - distributed
+  - numba
+  - pandas
+  - numpy
+  - scipy
+  - xarray
+  - nc-time-axis
+  - uxarray
+  - bottleneck
+  - jupyterlab
+  - dask-labextension
+  - ipywidgets
+  - matplotlib
+  - seaborn
+  - datashader
+  - holoviews
+  - geoviews
+  - statsmodels
+  - h5py
+  - netcdf4
+  - sympy
+  - cartopy
+  - metpy
+  - pyshtools
+  - pyspharm
+  - pint
+  - pint-xarray
+  - cf_xarray
+  - xeofs
+  - tqdm
+  - cdo
+  - pip
