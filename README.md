@@ -9,7 +9,7 @@ Companion code repository for the manuscript "Tropical Circulation Variance Resp
 - `notebooks`: contains all code used to generate the plots
 
 
-## Figure in manuscript and corresponding notebook (in `notebooks` folder)
+## Figures in the manuscript and corresponding notebook (in `notebooks` folder)
 - Fig. 1: `response_statistical_power.ipynb` (`min_ensemble_power.pdf` and `min_ensemble_regions_OMEGA.pdf`)
 - Fig. 2: `omega_monthly_var.ipynb` (`OMEGA_var_levlat_diff_2070vs1970.pdf`)
 - Fig. 3: `mse_budget_plots.ipynb` (`OMEGA_std_spatial_latlon_combined_2070vs1970.pdf`)
@@ -23,7 +23,7 @@ Companion code repository for the manuscript "Tropical Circulation Variance Resp
 - Fig. 11: `gms_monthly_var.ipynb` (`GMS_latlon_combined_2070vs1970.pdf`)
 - Fig. 12: `gms_sigma_fbm_comparison.ipynb` (`gms_sigma_fbm_response_Ocean.pdf`)
 - Fig. 13: N/A (schematic)
-- Fig. A1: `mse_budget_verification.ipynb` (`'MSE_budget_mean_spatial_DJF.pdf` and `budget_time_series_regional_hist_DJF.pdf`)
+- Fig. A1: `mse_budget_verification.ipynb` (`'MSE_budget_mean_spatial_DJF.pdf` and `budget_time_series_regional_hist_{east,west}_pacific.pdf`)
 - Fig. B1: `mse_budget_plots.ipynb` (`MSE_budget_var_gms_comps_sum_DJF.pdf`)
 - Fig. B2: `gms_monthly_var.ipynb` (`GMS_1_TZ3_Q_combined_2070vs1970_DJF.pdf`)
 - Fig. D1: `fbm_projection_vertical_mean.ipynb` (`fbm_proj_vertint_R2_latlon_seasons.pdf`)
